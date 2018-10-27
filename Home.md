@@ -1,1 +1,1 @@
-Welcome to the messenger-adapter wiki!
+* [Introduction](#Introduction)
